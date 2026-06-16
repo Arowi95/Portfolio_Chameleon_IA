@@ -3,6 +3,7 @@
 import { useState } from "react";
 import JobAnalyzer from "@/components/ai/JobAnalyzer";
 import ProjectCard from "@/components/projects/ProjectCard";
+import About from "@/components/layout/About";
 
 export default function Home() {
     const [results, setResults] = useState(null);
@@ -24,6 +25,7 @@ export default function Home() {
                     automáticamente mis proyectos más relevantes para esa oferta.
                 </p>
             </section>
+            <About />
 
             {/* Analyzer */}
             <JobAnalyzer
